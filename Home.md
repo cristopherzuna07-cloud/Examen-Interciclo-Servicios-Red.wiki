@@ -21,7 +21,7 @@ Documentación técnica integral de la implementación, aseguramiento (**SELinux
 
 ## Índice de Navegación de la Wiki
 
-1. [[1. Arquitectura e Infraestructura Base|Infraestructura-Base]] — Configuración de red estática, hostname, seguridad base (SELinux/Firewalld) y política de respaldos.
-2. [[2. Servicio de Nombres de Dominio (DNS - BIND)|Servicio-DNS]] — Despliegue de zona directa e inversa para `zuna.lab` y pruebas de resolución.
-3. [[3. Servidor Web (Apache HTTPD)|Servidor-Web]] — Publicación de sitio web institucional, etiquetado de contexto SELinux y apertura de firewall.
-4. [[4. Administración Remota y Transferencia Segura (SSH y SCP)|Administracion-Remota]] — Endurecimiento de OpenSSH en puerto no estándar (`2222`) y transferencia de archivos con MobaXterm.
+* **[1. Arquitectura e Infraestructura Base](https://github.com/cristopherzuna07-cloud/Examen-Interciclo-Servicios-Red/wiki/Infraestructura-Base)** — Configuración de red estática, hostname, seguridad base (SELinux/Firewalld) y política de respaldos.
+* **[2. Servicio de Nombres de Dominio (DNS - BIND)](https://github.com/cristopherzuna07-cloud/Examen-Interciclo-Servicios-Red/wiki/Servicio-DNS)** — Despliegue de zona directa e inversa para `zuna.lab` y pruebas de resolución.
+* **[3. Servidor Web (Apache HTTPD)](https://github.com/cristopherzuna07-cloud/Examen-Interciclo-Servicios-Red/wiki/Servidor-Web)** — Publicación de sitio web institucional, etiquetado de contexto SELinux y apertura de firewall.
+* **[4. Administración Remota y Transferencia Segura (SSH y SCP)](https://github.com/cristopherzuna07-cloud/Examen-Interciclo-Servicios-Red/wiki/Administracion-Remota)** — Endurecimiento de OpenSSH en puerto no estándar (`2222`) y transferencia de archivos con MobaXterm.
