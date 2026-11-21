@@ -1,3 +1,4 @@
+
 # 1. Arquitectura e Infraestructura Base
 
 ## 1.1. Identidad del Servidor, Direccionamiento IP y Conectividad
@@ -8,7 +9,7 @@ Se estableció una identidad única para el nodo servidor (`srv-zuna-rodriguez`)
     ping -c 10 8.8.8.8
 
 ### Evidencia 1: Verificación de Hostname, IP Estática y Conectividad
-![Estado inicial de red y conectividad](../blob/main/evidencias/1.png)
+![Estado inicial de red y conectividad](https://raw.githubusercontent.com/cristopherzuna07-cloud/Examen-Interciclo-Servicios-Red/main/evidencias/1.png)
 
 ---
 
@@ -20,4 +21,4 @@ Antes de modificar cualquier archivo de configuración crítico, se creó el dir
     firewall-cmd --get-default-zone
 
 ### Evidencia 2: Directorio de Respaldos, SELinux y Firewalld
-![Verificación de SELinux y Firewalld](../blob/main/evidencias/2.png)
+![Verificación de SELinux y Firewalld](https://raw.githubusercontent.com/cristopherzuna07-cloud/Examen-Interciclo-Servicios-Red/main/evidencias/2.png)
