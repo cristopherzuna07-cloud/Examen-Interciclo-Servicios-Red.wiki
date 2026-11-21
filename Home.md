@@ -19,9 +19,12 @@ Documentación técnica integral de la implementación, aseguramiento (**SELinux
 | **FQDN Administración Remota** | `ssh.zuna.lab` (Puerto TCP `2222`) |
 | **Estado de SELinux** | `Enforcing` (Política `targeted`) |
 
-## Índice de Navegación de la Wiki
+## Matriz de Servicios, Puertos y Políticas de Seguridad
 
-* **[1. Arquitectura e Infraestructura Base](https://github.com/cristopherzuna07-cloud/Examen-Interciclo-Servicios-Red/wiki/Infraestructura-Base)** — Configuración de red estática, hostname, seguridad base (SELinux/Firewalld) y política de respaldos.
-* **[2. Servicio de Nombres de Dominio (DNS - BIND)](https://github.com/cristopherzuna07-cloud/Examen-Interciclo-Servicios-Red/wiki/Servicio-DNS)** — Despliegue de zona directa e inversa para `zuna.lab` y pruebas de resolución.
-* **[3. Servidor Web (Apache HTTPD)](https://github.com/cristopherzuna07-cloud/Examen-Interciclo-Servicios-Red/wiki/Servidor-Web)** — Publicación de sitio web institucional, etiquetado de contexto SELinux y apertura de firewall.
-* **[4. Administración Remota y Transferencia Segura (SSH y SCP)](https://github.com/cristopherzuna07-cloud/Examen-Interciclo-Servicios-Red/wiki/Administracion-Remota)** — Endurecimiento de OpenSSH en puerto no estándar (`2222`) y transferencia de archivos con MobaXterm.
+| Servicio | Demonio | Protocolo / Puerto | Regla Firewalld | Contexto / Política SELinux |
+| :--- | :--- | :--- | :--- | :--- |
+| **Resolución de Nombres (DNS)** | `named` (BIND) | TCP/UDP `53` | `--add-service=dns` | `named_zone_t` (`/var/named/zuna.lab.zone`) |
+| **Servidor Web (HTTP)** | `httpd` (Apache) | TCP `80` | `--add-service=http` | `httpd_sys_content_t` (`/var/www/html`) |
+| **Administración Remota (SSH/SCP)** | `sshd` (OpenSSH) | TCP `2222` | `--add-port=2222/tcp` | `ssh_port_t` (Puerto personalizado `2222`) |
+
+> **Nota de Auditoría:** Todas las configuraciones críticas fueron respaldadas preventivamente en `/root/backups_interciclo/` antes de su modificación y validadas desde un nodo cliente Windows mediante `nslookup`, navegador web y **MobaXterm**. Utilice el panel lateral derecho (**Pages**) para navegar por cada módulo técnico y sus evidencias.
